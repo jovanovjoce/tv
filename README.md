@@ -54,3 +54,4 @@ Other TV Chennels:
 038 - Lolo Kids  
 039 - A2i Music  
 040 - Fashion TV 
+041 - Fashion TV 
